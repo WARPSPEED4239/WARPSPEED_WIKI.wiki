@@ -1,4 +1,4 @@
 # Season Setup
-# Drivetrain
-test
+# Swerve Drivetrain
+**Jittery & Steer Motors Are Loud**
 # Motor Control
